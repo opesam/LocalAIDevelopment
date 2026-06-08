@@ -1,0 +1,27 @@
+{
+  "equipmentId": "FBR-PNL-2847",
+  "manufacturer": "Corning",
+  "model": "OptiTap SC/APC 24-Port Patch Panel",
+  "serialNumber": "CRN-2024-FP-091847",
+  "installDate": "2024-03-15",
+  "location": "Cabinet 7A, Shelf 3, Central Office Building 2",
+  "specifications": {
+    "fiberType": "Single-mode OS2 (ITU-T G.652.D)",
+    "connectorType": "SC/APC (8° angle polish)",
+    "portCount": 24,
+    "wavelength": "1310/1550nm dual-window",
+    "maxInsertionLoss": "< 0.3 dB",
+    "returnLoss": "> 60 dB",
+    "operatingTemp": "-40°C to +75°C",
+    "spliceType": "Fusion (ribbon-compatible)"
+  },
+  "warnings": [
+    "LASER RADIATION - Do not stare into beam",
+    "Class 1M laser product per IEC 60825-1"
+  ],
+  "maintenanceHistory": [
+    { "date": "2024-03-15", "action": "Initial installation" },
+    { "date": "2024-09-22", "action": "Routine inspection - PASS" },
+    { "date": "2025-03-10", "action": "Port 7 cleaned - contamination detected" }
+  ]
+}

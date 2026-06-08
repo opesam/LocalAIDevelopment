@@ -1,0 +1,29 @@
+{
+  "equipmentId": "SW-AGG-5012",
+  "manufacturer": "Cisco",
+  "model": "Catalyst 9300-48P-E",
+  "serialNumber": "FCW2531L0AB",
+  "installDate": "2023-11-22",
+  "location": "Rack 12B, Unit 24-25, Distribution Hub East",
+  "specifications": {
+    "ports": "48x 1GbE PoE+ (IEEE 802.3at)",
+    "uplinks": "4x 10GbE SFP+ (Network Module)",
+    "stackBandwidth": "480 Gbps",
+    "poeCapacity": "740W (PoE+ budget)",
+    "firmware": "IOS-XE 17.9.4a",
+    "mgmtIP": "10.1.50.12",
+    "hostname": "DST-AGG-EAST-01",
+    "macAddress": "00:A3:8E:5C:12:F0",
+    "vlanTrunk": "100,200,300,400,500"
+  },
+  "warnings": [
+    "CAUTION: Multiple power sources",
+    "Hot-swappable PSU - Do not remove during operation"
+  ],
+  "maintenanceHistory": [
+    { "date": "2023-11-22", "action": "Initial rack & stack" },
+    { "date": "2024-02-14", "action": "Firmware upgrade 17.6.2 → 17.9.4" },
+    { "date": "2024-08-30", "action": "SFP+ module replaced (port Te1/1/1)" },
+    { "date": "2025-01-15", "action": "PoE budget audit - 68% utilized" }
+  ]
+}

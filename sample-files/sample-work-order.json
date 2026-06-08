@@ -1,0 +1,45 @@
+{
+  "id": "WO-SAMPLE-001",
+  "createdAt": "2025-06-08T14:30:00.000Z",
+  "status": "DRAFT",
+  "priority": "P2 - Urgent",
+  "title": "Signal Degradation — FBR-PNL-2847",
+  "description": "Detected abnormal insertion loss (>1.5 dB) at splice point. Likely caused by improper cable routing or mechanical stress on fiber jacket.",
+  "equipment": {
+    "id": "FBR-PNL-2847",
+    "manufacturer": "Corning",
+    "model": "OptiTap SC/APC 24-Port Patch Panel",
+    "serialNumber": "CRN-2024-FP-091847",
+    "location": "Cabinet 7A, Shelf 3, Central Office Building 2"
+  },
+  "diagnosis": {
+    "faultType": "Signal Degradation",
+    "severity": "high",
+    "rootCause": "Fiber micro-bend causing excessive attenuation",
+    "confidence": 0.85
+  },
+  "resolution": {
+    "action": "Re-route fiber and replace affected splice",
+    "steps": [
+      "Isolate affected fiber path using OTDR trace",
+      "Identify stress point location (estimated at 12.4m from patch panel)",
+      "Release cable ties causing mechanical stress",
+      "Re-splice at identified fault point using fusion splicer",
+      "Verify insertion loss < 0.3 dB post-repair",
+      "Update cable route documentation"
+    ],
+    "tools": ["Fusion Splicer", "OTDR", "Visual Fault Locator", "Fiber Cleaver"],
+    "parts": [
+      { "name": "Splice sleeve (60mm)", "qty": 2, "partNumber": "FBR-SS-60" },
+      { "name": "Fiber cleaning wipes", "qty": 1, "partNumber": "FBR-CW-100" }
+    ],
+    "estimatedDuration": "45 minutes",
+    "requiredSkillLevel": "Tier 2 - Fiber Specialist"
+  },
+  "metadata": {
+    "generatedBy": "Foundry Local v2.1",
+    "aiModel": "foundry-local-telecom-v2.1",
+    "runtime": "on-device (DirectML)",
+    "cloudDependency": "none"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "equipmentId": "PWR-UPS-0093",
+  "manufacturer": "APC (Schneider Electric)",
+  "model": "Smart-UPS SRT 3000VA RM",
+  "serialNumber": "AS2348120947",
+  "installDate": "2022-06-10",
+  "location": "Power Room A, Rack P1, Unit 1-4",
+  "specifications": {
+    "capacity": "3000VA / 2700W",
+    "inputVoltage": "200-240V AC (50/60 Hz)",
+    "outputVoltage": "230V AC (pure sine wave)",
+    "batteryType": "Sealed Lead-Acid (VRLA)",
+    "runtime": "8.2 min at full load",
+    "transferTime": "< 2ms (online double-conversion)",
+    "efficiency": "95% in normal mode",
+    "batteryAge": "3.5 years (replace at 4 yr)",
+    "loadPercent": "73%"
+  },
+  "warnings": [
+    "HIGH VOLTAGE - Authorized personnel only",
+    "Battery contains lead - dispose per local regulations",
+    "Do not block ventilation openings"
+  ],
+  "maintenanceHistory": [
+    { "date": "2022-06-10", "action": "Initial installation & calibration" },
+    { "date": "2023-06-15", "action": "Annual battery test - PASS (12.4 min runtime)" },
+    { "date": "2024-06-20", "action": "Annual battery test - MARGINAL (9.1 min runtime)" },
+    { "date": "2025-01-08", "action": "Runtime test - FAIL (6.8 min, below 8 min threshold)" }
+  ]
+}

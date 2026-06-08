@@ -1,0 +1,55 @@
+{
+  "name": "telecom-field-tech",
+  "version": "1.0.0",
+  "description": "Telecom Field Technician App — AI-powered equipment diagnostics with zero cloud dependency",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder --win"
+  },
+  "author": "Contoso Telecom",
+  "license": "MIT",
+  "build": {
+    "appId": "com.contoso.fieldai",
+    "productName": "Contoso Field AI",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "renderer/assets/logo.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "renderer/assets/logo.ico",
+      "uninstallerIcon": "renderer/assets/logo.ico"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "services/**/*",
+      "sample-files/**/*",
+      "node_modules/**/*"
+    ],
+    "asarUnpack": [
+      "services/windows-ocr-bridge.ps1"
+    ],
+    "extraResources": [
+      {
+        "from": "services/windows-ocr-bridge.ps1",
+        "to": "services/windows-ocr-bridge.ps1"
+      }
+    ]
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^26.15.2"
+  },
+  "dependencies": {
+    "docx": "^9.7.1",
+    "tesseract.js": "^7.0.0"
+  }
+}
