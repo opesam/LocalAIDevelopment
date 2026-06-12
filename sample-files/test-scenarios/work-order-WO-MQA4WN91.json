@@ -1,0 +1,51 @@
+{
+  "id": "WO-MQA4WN91",
+  "createdAt": "2026-06-11T23:34:14.197Z",
+  "status": "DRAFT",
+  "priority": "P3 - Standard",
+  "title": "Hardware Aging — SW-CORE-0088",
+  "description": "The dual 1100W PSUs installed on 2022-03-20 are nearing their expected lifespan, leading to potential failures.",
+  "equipment": {
+    "id": "SW-CORE-0088",
+    "manufacturer": "Cisco",
+    "model": "Nexus 9336C-FX2",
+    "serialNumber": "SAL2145Q8RB",
+    "location": "DC-East Rack A4 Unit 38-39"
+  },
+  "diagnosis": {
+    "faultType": "Hardware Aging",
+    "severity": "medium",
+    "rootCause": "Power Supply Units are aging.",
+    "confidence": 0.75
+  },
+  "resolution": {
+    "action": "Replace both power supplies.",
+    "steps": [
+      "Shut down the device.",
+      "Remove the faulty power supplies.",
+      "Install new power supplies.",
+      "Power on the device and verify operation.",
+      "Monitor for stability."
+    ],
+    "tools": [
+      "Torx T10 Screwdriver",
+      "Anti-static Mat"
+    ],
+    "parts": [
+      {
+        "name": "Power Supply Module",
+        "qty": 2,
+        "partNumber": "N9336CXPS1100W"
+      }
+    ],
+    "estimatedDuration": "60 minutes",
+    "requiredSkillLevel": "Tier 2 - Intermediate"
+  },
+  "metadata": {
+    "generatedBy": "Foundry Local",
+    "aiModel": "qwen2.5-7b-instruct-qnn-npu:2",
+    "runtime": "on-device (NPU / QNN Accelerated)",
+    "endpoint": "http://127.0.0.1:56621",
+    "cloudDependency": "none"
+  }
+}

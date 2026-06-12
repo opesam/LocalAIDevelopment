@@ -1,0 +1,52 @@
+{
+  "id": "WO-MQA5D0A3",
+  "createdAt": "2026-06-11T23:46:57.579Z",
+  "status": "DRAFT",
+  "priority": "P3 - Standard",
+  "title": "Connector Contamination — FBR-SPL-4721",
+  "description": "The presence of contamination on the fiber connectors is causing the issue, likely due to aging and exposure over time.",
+  "equipment": {
+    "id": "FBR-SPL-4721",
+    "manufacturer": "Corning",
+    "model": "OptiSheath Multiport Terminal 8",
+    "serialNumber": "CRN-2023-MT-044721",
+    "location": "Pole 47, Sector NW-12 Maple Street"
+  },
+  "diagnosis": {
+    "faultType": "Connector Contamination",
+    "severity": "medium",
+    "rootCause": "Connector Contamination",
+    "confidence": 0.95
+  },
+  "resolution": {
+    "action": "Clean and inspect all fiber ports",
+    "steps": [
+      "Power down the enclosure",
+      "Remove protective covers",
+      "Clean each fiber port with alcohol wipes",
+      "Inspect for any physical damage",
+      "Reinstall protective covers",
+      "Power up the enclosure and test"
+    ],
+    "tools": [
+      "Alcohol wipes",
+      "Static-free cloth"
+    ],
+    "parts": [
+      {
+        "name": "Alcohol wipes",
+        "qty": 1,
+        "partNumber": "XXX-001"
+      }
+    ],
+    "estimatedDuration": "30 minutes",
+    "requiredSkillLevel": "Tier 2 - Intermediate"
+  },
+  "metadata": {
+    "generatedBy": "Foundry Local",
+    "aiModel": "qwen2.5-7b-instruct-qnn-npu:2",
+    "runtime": "on-device (NPU / QNN Accelerated)",
+    "endpoint": "http://127.0.0.1:56621",
+    "cloudDependency": "none"
+  }
+}

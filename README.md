@@ -2,6 +2,20 @@
 
 > **AI-powered field technician application** combining Windows AI APIs (on-device OCR) with Foundry Local (agentic diagnostic workflow) — all running locally with **zero cloud dependency**.
 
+---
+
+## ⚠️ Disclaimer
+
+**This application is a demonstration/proof-of-concept only.** It is intended solely to showcase the capabilities of on-device AI using Microsoft Foundry Local and Windows AI APIs in a telecom field technician scenario.
+
+- **This is NOT a Microsoft licensed product or application.**
+- **This is NOT an officially supported Microsoft offering.**
+- **Use at your own risk.** No warranties, guarantees, or support are provided.
+- This demo uses simulated AI services. In a production scenario, real Windows AI APIs and Foundry Local models would be required.
+- Microsoft assumes no responsibility or liability for any use of this code.
+
+---
+
 ![WinUI 3](https://img.shields.io/badge/Design-WinUI%203-blue)
 ![Electron](https://img.shields.io/badge/Runtime-Electron-47848F)
 ![Offline](https://img.shields.io/badge/Mode-100%25%20Offline-green)
@@ -136,4 +150,8 @@ This app implements the **WinUI 3 / Fluent Design System**:
 
 ---
 
-*Built for the Microsoft Build 2025 Telecom Demo — showcasing Windows AI + Foundry Local running entirely on-device.*
+*Built as a demonstration — showcasing Windows AI + Foundry Local running entirely on-device for telecom field operations.*
+
+## ⚖️ License & Legal
+
+This project is provided "as-is" without warranty of any kind. This is **not** a Microsoft product, service, or officially supported application. It is a capability demonstration only. By using this code, you acknowledge that you do so entirely at your own risk.
